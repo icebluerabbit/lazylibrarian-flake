@@ -50,13 +50,13 @@ let
 in
 stdenvNoCC.mkDerivation (finalAttrs: {
   pname = "lazylibrarian";
-  version = "0-unstable-2026-09-25";
+  version = "0-unstable-2026-12-11";
 
   src = fetchFromGitLab {
     owner = "LazyLibrarian";
     repo = "LazyLibrarian";
-    rev = "061e07d8f07c3e6ba20f2fb77881d780545609de";
-    hash = "sha256-OZtetkItpsKliJvKgjFHWZu+90u3O3kmdprvWE9xjmw=";
+    rev = "a01447597581f03f6846f0c5f2993db2f3ab193b";
+    hash = "sha256-ymesIU+Y3N1Ug5XAKAa/KBrZPkt0tpg5t6HMT/CXTT8=";
   };
 
   # Declare ourselves a distribution package, which upstream's version.py invites
